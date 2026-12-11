@@ -1,5 +1,7 @@
 # fr-localization — French game localization patch skill
 
+> A combined edition that covers all 13 languages, with any of them as the source or the target, is at [game-localization-skill](https://github.com/higesho/game-localization-skill). Overview of all editions: https://higesho.github.io/ja/skills/
+
 A guide for building French translation patches for English PC games, written as a Claude skill (`SKILL.md` plus reference files). It targets French as written in France (fr-FR) and notes the differences for Québec (fr-CA), Belgium and Switzerland.
 
 It is derived from [jp-localization-skill](https://github.com/higesho/jp-localization-skill), which collects the techniques, decisions and pitfalls from localizing about 100 English PC games into Japanese, from DOS/DOSBox titles to native Windows games and newer engines (Unity, Unreal, Infinity Engine EE, Electron and others). The engine-level parts (finding text, injection, test harnesses, release checks) carry over directly. Encoding, fonts, layout and grammar have been rewritten for French: accented capitals and œ in old code pages, no-break spaces before `: ; ! ?` and inside « », 15–25% text expansion, elision, contractions and gender agreement in runtime-assembled text, tu/vous, and fr-FR/fr-CA differences.
